@@ -1,0 +1,377 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive File: [???] Unit - Research Log</title>
+  <style type="text/css">
+    body {
+      margin: 0;
+      padding: 22px 12px 48px 12px;
+      background-color: #111311;
+      color: #c8cec6;
+      font-family: Verdana, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      line-height: 1.55;
+      /* Faint CRT phosphor text bleed */
+      text-shadow: 0.6px 0 0 rgba(255, 70, 70, 0.14), -0.6px 0 0 rgba(70, 220, 255, 0.14);
+    }
+
+    a {
+      color: #84a0b8;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #b4cde0;
+    }
+
+    /* Main 2007-2009 fixed-width container */
+    .page-shell {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: #191c19;
+      border: 1px solid #3c423c;
+    }
+
+    /* Top utility banner */
+    .top-bar {
+      background-color: #232823;
+      border-bottom: 1px solid #3c423c;
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .site-name {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      font-weight: bold;
+      color: #d6dcd4;
+      letter-spacing: 0.5px;
+    }
+
+    .access-note {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11px;
+      color: #8b948b;
+    }
+
+    /* Breadcrumb strip */
+    .crumb-bar {
+      background-color: #151715;
+      border-bottom: 1px solid #2e332e;
+      padding: 5px 12px;
+      font-size: 11px;
+      color: #7d867d;
+    }
+
+    /* Classic 2-column table layout */
+    .layout-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .main-col {
+      vertical-align: top;
+      padding: 16px 18px 20px 18px;
+    }
+
+    .side-col {
+      width: 265px;
+      vertical-align: top;
+      padding: 16px 16px 20px 0;
+    }
+
+    h1 {
+      margin: 0 0 4px 0;
+      font-family: Tahoma, Verdana, Arial, sans-serif;
+      font-size: 17px;
+      font-weight: bold;
+      color: #e0e5de;
+    }
+
+    .sub-line {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11px;
+      color: #889188;
+      margin-bottom: 12px;
+    }
+
+    hr.rule {
+      border: 0;
+      border-top: 1px solid #343a34;
+      margin: 10px 0 14px 0;
+    }
+
+    .log-body p {
+      margin: 0 0 12px 0;
+      color: #c5ccc3;
+    }
+
+    .redacted {
+      background-color: #0b0c0b;
+      color: #8f968f;
+      padding: 0 3px;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+    }
+
+    /* Simple survival warning box */
+    .advisory-box {
+      margin-top: 16px;
+      padding: 9px 11px;
+      background-color: #141614;
+      border: 1px dashed #4a524a;
+      font-size: 11px;
+      color: #b4bcb2;
+    }
+
+    .advisory-title {
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      color: #cf8a82;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    /* Right-hand 2008 Wiki/Archive Infobox */
+    .infobox {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #141614;
+      border: 1px solid #3c423c;
+      font-size: 11px;
+    }
+
+    .infobox th {
+      background-color: #252b25;
+      color: #dce2da;
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid #3c423c;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11px;
+    }
+
+    .infobox td {
+      padding: 5px 8px;
+      border-top: 1px solid #282d28;
+      vertical-align: top;
+    }
+
+    .label-cell {
+      width: 88px;
+      color: #8a948a;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .val-cell {
+      color: #cbd2c9;
+    }
+
+    /* Silhouette viewport inside infobox */
+    .capture-cell {
+      padding: 8px !important;
+      border-top: 0 !important;
+      text-align: center;
+      background-color: #121412;
+    }
+
+    .capture-frame {
+      background: radial-gradient(circle at 50% 45%, #737d72 0%, #525b52 75%, #3d443d 100%);
+      border: 1px inset #2a302a;
+      padding: 12px 8px 8px 8px;
+      position: relative;
+    }
+
+    .silhouette {
+      display: block;
+      width: 100%;
+      max-width: 220px;
+      height: auto;
+      margin: 0 auto;
+
+      /* Default: turns a transparent quadraxis.png into a pure black silhouette */
+      filter: brightness(0) contrast(120%);
+
+      /* If quadraxis.png has a solid BLACK background instead of transparent,
+         comment out the filter line above and uncomment these two lines: */
+      /* filter: grayscale(1) brightness(14) contrast(14) invert(1); */
+      /* mix-blend-mode: multiply; */
+    }
+
+    .capture-caption {
+      margin-top: 6px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10px;
+      color: #869086;
+      text-align: left;
+    }
+
+    /* Footer */
+    .page-footer {
+      border-top: 1px solid #323732;
+      background-color: #141614;
+      padding: 7px 12px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10px;
+      color: #6f786f;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* CRT Monitor Filter Overlay */
+    .crt-scanlines {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0) 0px,
+          rgba(0, 0, 0, 0) 2px,
+          rgba(0, 0, 0, 0.24) 3px
+        );
+      animation: crtFlicker 0.14s infinite;
+    }
+
+    .crt-vignette {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1000;
+      box-shadow: inset 0 0 75px rgba(0, 0, 0, 0.72);
+      background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, 0.48) 100%);
+    }
+
+    @keyframes crtFlicker {
+      0% { opacity: 0.96; }
+      50% { opacity: 1; }
+      100% { opacity: 0.97; }
+    }
+
+    /* Responsive fallback on narrow screens */
+    @media (max-width: 650px) {
+      .layout-table,
+      .layout-table tbody,
+      .layout-table tr,
+      .main-col,
+      .side-col {
+        display: block;
+        width: 100%;
+      }
+      .side-col {
+        padding: 0 16px 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="crt-scanlines"></div>
+  <div class="crt-vignette"></div>
+
+  <div class="page-shell">
+    <div class="top-bar">
+      <span class="site-name">[???]</span>
+      <span class="access-note">??? &nbsp;|&nbsp; STATUS: UNRESOLVED</span>
+    </div>
+
+    <div class="crumb-bar">
+      <a href="#top" onclick="return false;">index</a> &gt;
+      <a href="#top" onclick="return false;">rogue_assets</a> &gt;
+      unit_unknown.html
+    </div>
+
+    <table class="layout-table" cellpadding="0" cellspacing="0">
+      <tr>
+        <td class="main-col">
+          <h1>Subject: <span class="redacted">[???]</span></h1>
+          <div class="sub-line">File Ref: Q-MOD-04 &nbsp;//&nbsp; Classification: Rogue Heavy Unit</div>
+          <hr class="rule" />
+
+          <div class="log-body">
+            <p>
+              The <span class="redacted">[???]</span> unit went rogue and entered the service of the <span class="redacted">[???]</span>. Its primary weapon system fires destructive matter-antimatter blasts. It uses a powerful missile battery for long-distance attacks.
+            </p>
+            <p>
+              The <span class="redacted">[???]</span> is incredibly durable and well-armored, but its leg and foot joints are vulnerable. Damaging these joints will eventually render it immobile.
+            </p>
+            <p>
+              Equipped with the eye of clarity, it pinpoints the weaknesses of its foes and exploits them. When your weaknesses are exposed, breaking line of sight is highly suggested. And if possible, disrupting its targetting system or eye of clarity module would higher the chances of survival.
+            </p>
+          </div>
+
+          <div class="advisory-box">
+            <div class="advisory-title">Field Advisory</div>
+            Do not engage in open sightlines while the Eye of Clarity is active. Prioritize mobility denial (leg/foot joints) and optical disruption before attempting direct assault.
+          </div>
+        </td>
+
+        <td class="side-col">
+          <table class="infobox" cellpadding="0" cellspacing="0">
+            <tr>
+              <th colspan="2">VISUAL RECORD // [???]</th>
+            </tr>
+            <tr>
+              <td colspan="2" class="capture-cell">
+                <div class="capture-frame">
+                  <img src="quadraxis.png" alt="Silhouette of rogue unit" class="silhouette" />
+                </div>
+                <div class="capture-caption">
+                  fig 1. silhouette isolate (quadraxis.png)<br />
+                  note: optical sensor array active
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="label-cell">Designation</td>
+              <td class="val-cell">[???]</td>
+            </tr>
+            <tr>
+              <td class="label-cell">Affiliation</td>
+              <td class="val-cell">[???] (Rogue)</td>
+            </tr>
+            <tr>
+              <td class="label-cell">Primary</td>
+              <td class="val-cell">Matter-antimatter blasts</td>
+            </tr>
+            <tr>
+              <td class="label-cell">Long-Range</td>
+              <td class="val-cell">Missile battery</td>
+            </tr>
+            <tr>
+              <td class="label-cell">Weak Point</td>
+              <td class="val-cell">Leg &amp; foot joints</td>
+            </tr>
+            <tr>
+              <td class="label-cell">Module</td>
+              <td class="val-cell">Eye of Clarity</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <div class="page-footer">
+      <span>file saved locally // do not mirror externally</span>
+      <span>display: 1024x768 recommended</span>
+    </div>
+  </div>
+</body>
+</html>
