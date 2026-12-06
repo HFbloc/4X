@@ -13,7 +13,7 @@
       font-family: Verdana, Arial, Helvetica, sans-serif;
       font-size: 12px;
       line-height: 1.55;
-      /* Faint CRT phosphor text bleed */
+   
       text-shadow: 0.6px 0 0 rgba(255, 70, 70, 0.14), -0.6px 0 0 rgba(70, 220, 255, 0.14);
     }
 
@@ -26,7 +26,6 @@
       color: #b4cde0;
     }
 
-    /* Main 2007-2009 fixed-width container */
     .page-shell {
       width: 100%;
       max-width: 760px;
@@ -35,7 +34,7 @@
       border: 1px solid #3c423c;
     }
 
-    /* Top utility banner */
+
     .top-bar {
       background-color: #232823;
       border-bottom: 1px solid #3c423c;
@@ -61,7 +60,7 @@
       color: #8b948b;
     }
 
-    /* Breadcrumb strip */
+
     .crumb-bar {
       background-color: #151715;
       border-bottom: 1px solid #2e332e;
@@ -70,7 +69,7 @@
       color: #7d867d;
     }
 
-    /* Classic 2-column table layout */
+
     .layout-table {
       width: 100%;
       border-collapse: collapse;
@@ -121,7 +120,7 @@
       font-weight: bold;
     }
 
-    /* Simple survival warning box */
+
     .advisory-box {
       margin-top: 16px;
       padding: 9px 11px;
@@ -139,7 +138,6 @@
       text-transform: uppercase;
     }
 
-    /* Right-hand 2008 Wiki/Archive Infobox */
     .infobox {
       width: 100%;
       border-collapse: collapse;
@@ -176,7 +174,6 @@
       color: #cbd2c9;
     }
 
-    /* Silhouette viewport inside infobox */
     .capture-cell {
       padding: 8px !important;
       border-top: 0 !important;
@@ -198,11 +195,7 @@
       height: auto;
       margin: 0 auto;
 
-      /* Default: turns a transparent quadraxis.png into a pure black silhouette */
-      /*filter: brightness(0) contrast(120%);
 
-      /* If quadraxis.png has a solid BLACK background instead of transparent,
-         comment out the filter line above and uncomment these two lines: */
       filter: grayscale(1) brightness(14) contrast(14) invert(1); 
       mix-blend-mode: multiply; 
     }
@@ -215,7 +208,7 @@
       text-align: left;
     }
 
-    /* Footer */
+
     .page-footer {
       border-top: 1px solid #323732;
       background-color: #141614;
@@ -229,7 +222,7 @@
       gap: 6px;
     }
 
-    /* CRT Monitor Filter Overlay */
+
     .crt-scanlines {
       position: fixed;
       top: 0;
@@ -266,7 +259,7 @@
       100% { opacity: 0.97; }
     }
 
-    /* Responsive fallback on narrow screens */
+
     @media (max-width: 650px) {
       .layout-table,
       .layout-table tbody,
